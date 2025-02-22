@@ -4,6 +4,7 @@ This "user level" grants the user certain permissions to execute commands. Each 
 The higher the numeric value of a role is, the more permissions it grants.
 
 The currently available user levels are:
+* Unregistered (-1; internal only, can be used for authentication checks)
 * User (0)
 * Administrator (50)
 
