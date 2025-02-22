@@ -1,0 +1,8 @@
+The user table contains a field defining the role of an user in a numeric form (>= 0).
+This "user level" grants the user certain permissions to execute commands. Each command should define a minimum user level that is required to execute this command.
+
+The currently available user levels are:
+* User (0)
+* Administrator (50)
+
+The default user level is 0.
