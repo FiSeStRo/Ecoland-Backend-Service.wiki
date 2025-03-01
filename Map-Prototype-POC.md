@@ -49,15 +49,6 @@ Table buildings {
 2 new Tables will be created map and city: 
 adjust one map point to multiple productId
 ```sql
-Table map {
-  lan int
-  lat int
-  name varchar
-  city_id int
-  primary key (lan, lat)
-  foreign key (city_id) references city(id)
-}
-
 Table city {
   id int [pk]
   name varchar
