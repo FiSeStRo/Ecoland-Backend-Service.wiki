@@ -53,9 +53,7 @@ Table map {
   lat int
   name varchar
   city_id int
-  agriculture int
-  raw_materials int
-  forestry int
+  propertiesId int
   primary key (lan, lat)
   foreign key (city_id) references city(id)
 }
@@ -64,6 +62,11 @@ Table city {
   id int [pk]
   name varchar
   pop int [not null]
+}
+
+Table rel_product {
+  proprtiesId int [pk]
+  prouctId int
 }
 
 ```
