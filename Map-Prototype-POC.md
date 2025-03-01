@@ -65,7 +65,8 @@ Table city {
 }
 
 Table rel_product {
-  proprtiesId int [pk]
+  lan int 
+  lat int 
   prouctId int
 }
 
