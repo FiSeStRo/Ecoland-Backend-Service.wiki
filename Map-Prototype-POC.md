@@ -53,14 +53,14 @@ Table city {
   id int [pk]
   name varchar
   pop int [not null]
-  lan int [not null]
+  lon int [not null]
   lat int [not null]
 }
 
 Table rel_product {
-  lan int [pk]
+  lon int [pk]
   lat int [pk]
-  prouctId int [pk]
+  product_id int [pk]
   value int
 }
 
