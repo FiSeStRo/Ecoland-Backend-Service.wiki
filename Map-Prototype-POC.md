@@ -50,11 +50,10 @@ Table buildings {
 adjust one map point to multiple productId
 ```sql
 Table city {
-  id int [pk]
+  lon int [not null][pk]
+  lat int [not null][pk]
   name varchar
   pop int [not null]
-  lon int [not null]
-  lat int [not null]
 }
 
 Table rel_product {
